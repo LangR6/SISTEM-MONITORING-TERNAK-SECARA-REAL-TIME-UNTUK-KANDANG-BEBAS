@@ -1,0 +1,26 @@
+
+# Environment dan informasi rahasia
+**/.env
+**/.env.*
+!**/.env.example
+**/auth.json
+
+# Laravel dependencies dan cache
+**/vendor/
+**/node_modules/
+**/storage/*.key
+
+# PlatformIO build files
+**/.pio/
+**/.cache/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# IDE
+.idea/
+.fleet/
